@@ -1,0 +1,10 @@
+{
+  "name": "Iron Log",
+  "short_name": "Iron Log",
+  "description": "Track workouts, weights, reps, sets, and gym streaks.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#14161C",
+  "theme_color": "#14161C",
+  "icons": []
+}
